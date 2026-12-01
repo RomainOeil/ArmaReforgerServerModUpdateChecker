@@ -9,10 +9,12 @@ The script in the console all actions and mods checked by it and display a list 
 **It only change the mod info on the config file, it DOESN'T update the installed version of the mod. You will still need to start the server to download the update**
 
 ## Requirements
-[Python](https://www.python.org/downloads/) >= 3.10.0 to run the script
-[Pip](https://pip.pypa.io/en/stable/installation/) to install the dependecies if needed (Come default if installed Python from python.org)
-[Requests](https://pypi.org/project/requests/), for requests to the Arma Refoger Workshop website, included in [requirements.txt](requirements.txt)
-[Beautifulsoup4](https://pypi.org/project/beautifulsoup4/), for parsing the webpage and finding mod version, included in [requirements.txt](requirements.txt)
+<ul>
+    <li>[Python](https://www.python.org/downloads/) >= 3.10.0 to run the script</li>
+    <li>[Pip](https://pip.pypa.io/en/stable/installation/) to install the dependecies if needed (Come default if installed Python from python.org)</li>
+    <li>[Requests](https://pypi.org/project/requests/), for requests to the Arma Refoger Workshop website, included in [requirements.txt](requirements.txt)</li>
+    <li>[Beautifulsoup4](https://pypi.org/project/beautifulsoup4/), for parsing the webpage and finding mod version, included in [requirements.txt](requirements.txt)</li>
+</ul>
 
 You can check your Python version by typing `python --version` in a terminal.
 
