@@ -10,10 +10,10 @@ The script in the console all actions and mods checked by it and display a list 
 
 ## Requirements
 <ul>
-    <li>[Python](https://www.python.org/downloads/) >= 3.10.0 to run the script</li>
-    <li>[Pip](https://pip.pypa.io/en/stable/installation/) to install the dependecies if needed (Come default if installed Python from python.org)</li>
-    <li>[Requests](https://pypi.org/project/requests/), for requests to the Arma Refoger Workshop website, included in [requirements.txt](requirements.txt)</li>
-    <li>[Beautifulsoup4](https://pypi.org/project/beautifulsoup4/), for parsing the webpage and finding mod version, included in [requirements.txt](requirements.txt)</li>
+    <li><a href="https://www.python.org/downloads/">Python</a> >= 3.10.0 to run the script</li>
+    <li><a href="(https://pip.pypa.io/en/stable/installation/">Pip</a> to install the dependecies if needed (Come default if installed Python from python.org)</li>
+    <li><a href="https://pypi.org/project/requests/">Requests</a>, for requests to the Arma Refoger Workshop website, included in [requirements.txt](requirements.txt)</li>
+    <li><a href="https://pypi.org/project/beautifulsoup4/">Beautifulsoup4</a>, for parsing the webpage and finding mod version, included in [requirements.txt](requirements.txt)</li>
 </ul>
 
 You can check your Python version by typing `python --version` in a terminal.
