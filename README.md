@@ -29,5 +29,7 @@ Place [modUpdateChecker.py](modUpdateChecker.py) where you want, for example, ri
 Type:
 >python modUpdateChecker.py <string:path_to_config_json> [bool:update_config]
 
-`path_to_config_json`: It is the path to the config file, if the script and config are in the same folder, just typing the name of the file is enough. The script can also take path to the file.
-`update_config`: Optional boolean flag, False by default. If False, the script will only list the mods needing updates. If True, it will also change the config file to update the mod inside.
+<ul>
+    <li>`path_to_config_json`: It is the path to the config file, if the script and config are in the same folder, just typing the name of the file is enough. The script can also take path to the file.</li>
+    <li>`update_config`: Optional boolean flag, False by default. If False, the script will only list the mods needing updates. If True, it will also change the config file to update the mod inside.</li>
+</ul>
